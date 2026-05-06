@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nosso Tempo Juntos 💛</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ TELA INICIAL (SPLASH) ══ -->
+  <div id="splash">
+    <div class="splash-particles" id="splashParticles"></div>
+    <div class="splash-heart">💛</div>
+    <h1 class="splash-title">Nosso Tempo Juntos</h1>
+    <p class="splash-sub">uma história de amor</p>
+    <button class="splash-btn" onclick="enterSite()">✦ Entrar ✦</button>
+  </div>
+
+  <!-- ══ FUNDO ══ -->
+  <div class="nebula nebula-1"></div>
+  <div class="nebula nebula-2"></div>
+  <div class="nebula nebula-3"></div>
+  <div class="stars" id="starsCanvas"></div>
+
+  <!-- ══ CONTEÚDO PRINCIPAL ══ -->
+  <div class="container" id="mainContent">
+
+    <div class="heart-orbit">
+      <div class="orbit-dot"></div>
+      <div class="orbit-dot"></div>
+      <div class="orbit-dot"></div>
+      <span class="heart-center">💛</span>
+    </div>
+
+    <h1 class="title">Nosso Tempo Juntos</h1>
+    <p class="subtitle">desde o primeiro dia</p>
+    <p class="since-date" id="since-text">Carregando…</p>
+
+    <div class="divider"></div>
+
+    <div class="counter-grid">
+      <div class="counter-card">
+        <span class="counter-number" id="cnt-years">—</span>
+        <span class="counter-label">Anos</span>
+      </div>
+      <div class="counter-card">
+        <span class="counter-number" id="cnt-days">—</span>
+        <span class="counter-label">Dias</span>
+      </div>
+      <div class="counter-card">
+        <span class="counter-number" id="cnt-hours">—</span>
+        <span class="counter-label">Horas</span>
+      </div>
+      <div class="counter-card">
+        <span class="counter-number" id="cnt-minutes">—</span>
+        <span class="counter-label">Minutos</span>
+      </div>
+    </div>
+
+    <p class="phrase">
+      Já vivemos <span id="phrase-days">—</span> dias incríveis juntos ✨
+    </p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
