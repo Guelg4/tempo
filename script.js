@@ -99,6 +99,8 @@ function update() {
   const totalMins  = Math.floor(diff / 60000);
   const totalHours = Math.floor(totalMins / 60);
   const totalDays  = Math.floor(totalHours / 24);
+  const totalSeconds = Math.floor(diff / 1000);
+  const remainSeconds = totalSeconds % 60;
 
   let years = now.getFullYear() - START_DATE.getFullYear();
   const mDiff = now.getMonth() - START_DATE.getMonth();
@@ -117,6 +119,7 @@ function update() {
   document.getElementById('cnt-days').textContent    = remainDays;
   document.getElementById('cnt-hours').textContent   = String(remainHours).padStart(2, '0');
   document.getElementById('cnt-minutes').textContent = String(remainMins).padStart(2, '0');
+  document.getElementById('cnt-seconds').textContent = String(remainSeconds).padStart(2, '0');
   document.getElementById('phrase-days').textContent = totalDays.toLocaleString('pt-BR');
 }
 
@@ -124,4 +127,4 @@ function update() {
 createStars();
 createSplashParticles();
 update();
-setInterval(update, 30000);
+setInterval(update, 1000);
